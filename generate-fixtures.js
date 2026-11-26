@@ -2283,16 +2283,16 @@ var REFERENCES = {
             ])
         ),
     },
-    // 11674; its set isn't among the built-in icons
+    // 11674
     refBeneathTheCity: {
         Faces: ['agendaFrontPortrait', 'enemy'],
         Card: {
             Artist: 'JB Casacop',
             ArtistBack: 'JB Casacop',
             Copyright: '© 2025 FFG',
-            Collection: 'CoreSet',
+            Collection: 'TheDrownedCity',
             CollectionNumber: '174',
-            Encounter: 'TheGathering',
+            Encounter: 'SepulchreOfTheSleeper',
             EncounterType: '0',
             EncounterNumber: '2',
             EncounterTotal: '9',
