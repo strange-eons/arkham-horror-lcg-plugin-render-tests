@@ -38,7 +38,7 @@ tokenRules: 148 of 151 the same
   tokenRules/noCollectorLine front reopened side 1: rows 530-537
   tokenRules/noCollectorLine other back side 0: rows 531-537
   tokenRules/noCollectorLine other back reopened side 0: rows 531-537
-treachery: 31 of 31 the same
+treachery: 35 of 35 the same
 asset: 79 of 79 the same
 event: 51 of 51 the same
 skill: 35 of 35 the same
@@ -52,7 +52,7 @@ customizableBack: 5 of 7 the same
   customizableBack/default other back reopened side 0: rows 531-537
   customizableBack/filled other back side 0: rows 531-537
   customizableBack/filled other back reopened side 0: rows 531-537
-location: 43 of 43 the same
+location: 47 of 47 the same
 locationBack: 11 of 15 the same
   locationBack/default other back side 0: rows 531-537
   locationBack/default other back reopened side 0: rows 531-537

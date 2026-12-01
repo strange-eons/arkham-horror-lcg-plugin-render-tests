@@ -1540,6 +1540,11 @@ var FACE_VARIANTS = {
     },
     location: {
         dashes: { Shroud: '-', Clues: '-' },
+        // flavor a little above the middle of the space below short rules
+        fillFlavor: {
+            FillFlavor: '1',
+            Rules: 'Forced - After you enter: Take 1 horror.',
+        },
         // art short of its clip region, mirrored into the bleed only when
         // enabled, as the preference is off; the texture fills to its edges
         artInset: { ArtInset: 4, ArtSource: TEXTURE },
@@ -1674,6 +1679,11 @@ var FACE_VARIANTS = {
     },
     treachery: {
         weakness: { Subtype: 'Weakness' },
+        // flavor centered above victory, lifted off the bottom
+        fillShort: {
+            FillFlavor: '1',
+            Rules: '<b>Revelation</b> - Take 1 horror.',
+        },
         basicWeakness: { Subtype: 'BasicWeakness' },
         storyWeakness: { Subtype: 'StoryWeakness' },
         customIcons: {
