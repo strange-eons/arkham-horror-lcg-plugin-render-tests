@@ -1742,6 +1742,22 @@ var FACE_VARIANTS = {
     },
     story: {
         classGuardian: { StoryClass: 'Guardian' },
+        // victory, the last block, at the bottom of the text
+        fillVictory: { FillFlavor: '1' },
+        // at the bottom above the tracking box
+        fillVictoryTracker: {
+            FillFlavor: '1',
+            TrackerBox: 'Clues',
+            TrackerHeight: '120',
+        },
+        // victory followed by more text stays where it is
+        fillVictoryNotLast: {
+            FillFlavor: '1',
+            BlockCount: '10',
+            BlockStyle10: 'rules',
+            BlockText10: 'Then shuffle the encounter deck.',
+            BlockSpacing10: '0',
+        },
         replaced: {
             Card: {
                 TemplateReplacement: REPLACEMENT_IMAGE,
@@ -4140,6 +4156,7 @@ function writeMirrorEdges() {
 // an enemy with flavor and victory, without either, and with text that must
 // scale, and a treachery; then checks the enemy editor's check box sets the
 // key on each side.
+
 function writeFillFlavor() {
     var RenderTarget = Packages.ca.cgjennings.apps.arkham.sheet.RenderTarget;
     var Language = Packages.resources.Language;

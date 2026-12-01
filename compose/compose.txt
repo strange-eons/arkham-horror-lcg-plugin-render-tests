@@ -22,7 +22,7 @@ scenarioRules: 8 of 11 the same
   scenarioRules/filled other back reopened side 0: rows 531-537
   scenarioRules/resolution other back side 0: rows 531-537
   scenarioRules/resolution other back reopened side 0: rows 531-537
-story: 31 of 35 the same
+story: 43 of 47 the same
   story/customIcons other back side 1: rows 55-80
   story/customIcons other back reopened side 1: rows 55-80
   story/noCollectorLine back side 0: rows 509-515

@@ -30,6 +30,7 @@ setting Encounter = CustomEncounterSet
 setting EncounterNumber = 1
 setting EncounterTotal = 1
 setting EncounterType = -1
+setting FillFlavor = 0
 setting FillFlavorBack = 0
 setting FlavorBack = 
 setting FlavorBackSpacing = 0
