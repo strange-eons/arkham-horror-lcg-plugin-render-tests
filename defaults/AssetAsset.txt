@@ -7,12 +7,11 @@ name
 portrait 0 AHLCG-AssetFace-Portrait
 portrait 1 AHLCG-AssetFace-BackPortrait
 portrait 2 AHLCG-Face-Collection
-portrait 3 AHLCG-Face-Encounter
+portrait 3 AHLCG-AssetFace-Encounter
 setting AHLCG-Asset-Default-bleed-margin = 8.64
 setting AHLCG-Asset-Default-template = ArkhamHorrorLCG/templates/AHLCG-Asset-G.jp2
 setting AHLCG-AssetFace-BackPortrait-MirrorEdges = Default
 setting AHLCG-AssetFace-Portrait-MirrorEdges = Default
-setting AHLCG-Face-Encounter-portrait-clip-region = 333,16,20,20
 setting Artist = 
 setting ArtistBack = 
 setting CardClass = Guardian

@@ -7,14 +7,13 @@ name
 portrait 0 AHLCG-ActFace-Portrait
 portrait 1 AHLCG-EnemyFace-BackPortrait
 portrait 2 AHLCG-Face-Collection
-portrait 3 AHLCG-Face-Encounter
+portrait 3 AHLCG-ActFace-Encounter
 setting AHLCG-Act-Default-bleed-margin = 8.64
 setting AHLCG-Act-Default-template = ArkhamHorrorLCG/templates/AHLCG-Act.jp2
 setting AHLCG-ActFace-Portrait-MirrorEdges = Default
 setting AHLCG-Enemy-Default-bleed-margin = 8.64
 setting AHLCG-Enemy-Default-template = ArkhamHorrorLCG/templates/AHLCG-Enemy.jp2
 setting AHLCG-EnemyFace-BackPortrait-MirrorEdges = Default
-setting AHLCG-Face-Encounter-portrait-clip-region = 128,33,23,23
 setting ActStory = 
 setting ActStorySpacing = 0
 setting Artist = 

@@ -6,8 +6,7 @@ cornerRadius 8
 name 
 portrait 0 AHLCG-TreacheryFace-BackPortrait
 portrait 1 AHLCG-Face-Collection
-portrait 2 AHLCG-Face-Encounter
-setting AHLCG-Face-Encounter-portrait-clip-region = 308,36,29,28
+portrait 2 AHLCG-StoryFace-Encounter
 setting AHLCG-Story-Default-bleed-margin = 8.64
 setting AHLCG-Story-Default-template = ArkhamHorrorLCG/templates/AHLCG-Story.jp2
 setting AHLCG-Treachery-Default-bleed-margin = 8.64

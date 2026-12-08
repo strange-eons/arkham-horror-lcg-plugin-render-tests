@@ -4,8 +4,7 @@ frontTemplateKey AHLCG-FlexibleHandler-Front
 backTemplateKey AHLCG-FlexibleHandler-Back
 cornerRadius 8
 name 
-portrait 0 AHLCG-Face-Encounter
-setting AHLCG-Face-Encounter-portrait-clip-region = 35,58,29,29
+portrait 0 AHLCG-ActBackFace-Encounter
 setting AHLCG-FlexibleHandler-Back-bleed-margin = 8.64
 setting AHLCG-FlexibleHandler-Back-template = ArkhamHorrorLCG/templates/AHLCG-ActBack.jp2
 setting AHLCG-FlexibleHandler-Front-bleed-margin = 8.64

@@ -6,13 +6,12 @@ cornerRadius 8
 name 
 portrait 0 AHLCG-EventFace-Portrait
 portrait 1 AHLCG-Face-Collection
-portrait 2 AHLCG-Face-Encounter
+portrait 2 AHLCG-EventFace-Encounter
 setting AHLCG-Event-Default-bleed-margin = 8.64
 setting AHLCG-Event-Default-template = ArkhamHorrorLCG/templates/AHLCG-Event-G.jp2
 setting AHLCG-EventBack-Default-bleed-margin = 8.64
 setting AHLCG-EventBack-Default-template = ArkhamHorrorLCG/templates/AHLCG-PlayerBack.jp2
 setting AHLCG-EventFace-Portrait-MirrorEdges = Default
-setting AHLCG-Face-Encounter-portrait-clip-region = 175,265,25,25
 setting Artist = 
 setting BackTypeBack = Player
 setting CardClass = Guardian

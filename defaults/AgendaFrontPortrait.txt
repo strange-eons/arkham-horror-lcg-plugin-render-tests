@@ -6,13 +6,12 @@ cornerRadius 8
 name 
 portrait 0 AHLCG-AgendaFrontPortraitFace-Portrait
 portrait 1 AHLCG-Face-Collection
-portrait 2 AHLCG-Face-Encounter
+portrait 2 AHLCG-AgendaFrontPortraitFace-Encounter
 setting AHLCG-AgendaBack-Default-bleed-margin = 8.64
 setting AHLCG-AgendaBack-Default-template = ArkhamHorrorLCG/templates/AHLCG-AgendaBack.jp2
 setting AHLCG-AgendaFrontPortrait-Default-bleed-margin = 8.64
 setting AHLCG-AgendaFrontPortrait-Default-template = ArkhamHorrorLCG/templates/AHLCG-AgendaFrontPortrait.jp2
 setting AHLCG-AgendaFrontPortraitFace-Portrait-MirrorEdges = Default
-setting AHLCG-Face-Encounter-portrait-clip-region = 40,212,27,27
 setting AgendaStory = 
 setting AgendaStorySpacing = 0
 setting Artist = 

@@ -7,11 +7,10 @@ name
 portrait 0 AHLCG-EnemyLocationFace-Portrait
 portrait 1 AHLCG-LocationFace-BackPortrait
 portrait 2 AHLCG-Face-Collection
-portrait 3 AHLCG-Face-Encounter
+portrait 3 AHLCG-EnemyLocationFace-Encounter
 setting AHLCG-EnemyLocation-Default-bleed-margin = 8.64
 setting AHLCG-EnemyLocation-Default-template = ArkhamHorrorLCG/templates/AHLCG-EnemyLocation.jp2
 setting AHLCG-EnemyLocationFace-Portrait-MirrorEdges = Default
-setting AHLCG-Face-Encounter-portrait-clip-region = 174,308,24,24
 setting AHLCG-Location-Default-bleed-margin = 8.64
 setting AHLCG-Location-Default-template = ArkhamHorrorLCG/templates/AHLCG-Location.jp2
 setting AHLCG-LocationFace-BackPortrait-MirrorEdges = Default
