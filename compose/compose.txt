@@ -8,7 +8,7 @@ encounterBack: 5 of 7 the same
   encounterBack/default other back reopened side 0: rows 531-537
   encounterBack/filled other back side 0: rows 531-537
   encounterBack/filled other back reopened side 0: rows 531-537
-enemy: 60 of 63 the same
+enemy: 68 of 71 the same
   enemy/noCollectorLine back side 0: rows 531-537
   enemy/noCollectorLine back reopened side 0: rows 531-537
   enemy/noCollectorLine front side 1: rows 530-537
@@ -22,26 +22,24 @@ scenarioRules: 8 of 11 the same
   scenarioRules/filled other back reopened side 0: rows 531-537
   scenarioRules/resolution other back side 0: rows 531-537
   scenarioRules/resolution other back reopened side 0: rows 531-537
-story: 43 of 47 the same
-  story/customIcons other back side 1: rows 55-80
-  story/customIcons other back reopened side 1: rows 55-80
+story: 48 of 51 the same
   story/noCollectorLine back side 0: rows 509-515
   story/noCollectorLine back reopened side 0: rows 509-515
   story/noCollectorLine front side 1: rows 508-515
   story/noCollectorLine front reopened side 1: rows 508-515
   story/noCollectorLine other back side 0: rows 531-537
   story/noCollectorLine other back reopened side 0: rows 531-537
-tokenRules: 148 of 151 the same
+tokenRules: 152 of 155 the same
   tokenRules/noCollectorLine back side 0: rows 531-537
   tokenRules/noCollectorLine back reopened side 0: rows 531-537
   tokenRules/noCollectorLine front side 1: rows 530-537
   tokenRules/noCollectorLine front reopened side 1: rows 530-537
   tokenRules/noCollectorLine other back side 0: rows 531-537
   tokenRules/noCollectorLine other back reopened side 0: rows 531-537
-treachery: 35 of 35 the same
-asset: 79 of 79 the same
-event: 51 of 51 the same
-skill: 35 of 35 the same
+treachery: 43 of 43 the same
+asset: 83 of 83 the same
+event: 59 of 59 the same
+skill: 43 of 43 the same
 customizable: 5 of 7 the same, shared CustName1, CustName2
   customizable/default other back side 0: rows 531-537
   customizable/default other back reopened side 0: rows 531-537
@@ -52,8 +50,8 @@ customizableBack: 5 of 7 the same
   customizableBack/default other back reopened side 0: rows 531-537
   customizableBack/filled other back side 0: rows 531-537
   customizableBack/filled other back reopened side 0: rows 531-537
-location: 47 of 47 the same
-locationBack: 11 of 15 the same
+location: 51 of 51 the same
+locationBack: 14 of 19 the same
   locationBack/default other back side 0: rows 531-537
   locationBack/default other back reopened side 0: rows 531-537
   locationBack/filled other back side 0: rows 531-537
@@ -62,15 +60,19 @@ locationBack: 11 of 15 the same
   locationBack/noEncounterIcon other back reopened side 0: rows 531-537
   locationBack/returnTo other back side 0: rows 531-537
   locationBack/returnTo other back reopened side 0: rows 531-537
-key: 16 of 19 the same
+  locationBack/crosshair other back side 0: rows 531-537
+  locationBack/crosshair other back reopened side 0: rows 531-537
+key: 19 of 23 the same
   key/filled front side 1: rows 506-518
   key/filled front reopened side 1: rows 506-518
   key/returnTo front side 1: rows 506-518
   key/returnTo front reopened side 1: rows 506-518
   key/customIcons front side 1: rows 506-518
   key/customIcons front reopened side 1: rows 506-518
-investigator: 23 of 23 the same
-investigatorBack: 14 of 19 the same, shared CardClass, Subtitle
+  key/crosshair front side 1: rows 506-518
+  key/crosshair front reopened side 1: rows 506-518
+investigator: 27 of 27 the same
+investigatorBack: 17 of 23 the same, shared CardClass, Subtitle
   investigatorBack/default other back side 0: rows 531-537
   investigatorBack/default other back reopened side 0: rows 531-537
   investigatorBack/filled other back side 0: rows 531-537
@@ -81,8 +83,10 @@ investigatorBack: 14 of 19 the same, shared CardClass, Subtitle
   investigatorBack/neutral other back reopened side 0: rows 531-537
   investigatorBack/story other back side 0: rows 531-537
   investigatorBack/story other back reopened side 0: rows 531-537
-act: 43 of 43 the same, shared ScenarioDeckID, ScenarioIndex
-actBack: 11 of 15 the same, shared ScenarioDeckID, ScenarioIndex
+  investigatorBack/crosshair other back side 0: rows 531-537
+  investigatorBack/crosshair other back reopened side 0: rows 531-537
+act: 47 of 47 the same, shared ScenarioDeckID, ScenarioIndex
+actBack: 14 of 19 the same, shared ScenarioDeckID, ScenarioIndex
   actBack/default other back side 0: rows 531-537
   actBack/default other back reopened side 0: rows 531-537
   actBack/filled other back side 0: rows 531-537
@@ -91,16 +95,20 @@ actBack: 11 of 15 the same, shared ScenarioDeckID, ScenarioIndex
   actBack/returnTo other back reopened side 0: rows 531-537
   actBack/twoDigitIndex other back side 0: rows 531-537
   actBack/twoDigitIndex other back reopened side 0: rows 531-537
-agenda: 47 of 47 the same, shared ScenarioDeckID, ScenarioIndex
-agendaBack: 8 of 11 the same, shared ScenarioDeckID, ScenarioIndex
+  actBack/crosshair other back side 0: rows 531-537
+  actBack/crosshair other back reopened side 0: rows 531-537
+agenda: 51 of 51 the same, shared ScenarioDeckID, ScenarioIndex
+agendaBack: 11 of 15 the same, shared ScenarioDeckID, ScenarioIndex
   agendaBack/default other back side 0: rows 531-537
   agendaBack/default other back reopened side 0: rows 531-537
   agendaBack/filled other back side 0: rows 531-537
   agendaBack/filled other back reopened side 0: rows 531-537
   agendaBack/returnTo other back side 0: rows 531-537
   agendaBack/returnTo other back reopened side 0: rows 531-537
-agendaFrontPortrait: 19 of 19 the same, shared ScenarioDeckID, ScenarioIndex
-agendaPortrait: 15 of 15 the same
+  agendaBack/crosshair other back side 0: rows 531-537
+  agendaBack/crosshair other back reopened side 0: rows 531-537
+agendaFrontPortrait: 23 of 23 the same, shared ScenarioDeckID, ScenarioIndex
+agendaPortrait: 19 of 19 the same
 portrait: 8 of 11 the same
   portrait/default other back side 0: rows 531-537
   portrait/default other back reopened side 0: rows 531-537
@@ -108,5 +116,5 @@ portrait: 8 of 11 the same
   portrait/filled other back reopened side 0: rows 531-537
   portrait/noArtist other back side 0: rows 531-537
   portrait/noArtist other back reopened side 0: rows 531-537
-treacheryLocation: 19 of 19 the same
-enemyLocation: 19 of 19 the same
+treacheryLocation: 23 of 23 the same
+enemyLocation: 23 of 23 the same

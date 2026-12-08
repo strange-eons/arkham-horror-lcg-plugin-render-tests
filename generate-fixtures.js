@@ -1922,6 +1922,58 @@ var FACE_VARIANTS = {
     },
 };
 
+// The crosshair icon template as a custom encounter icon, placed
+// automatically, on each face that draws an encounter icon: its red corners
+// should meet the disc's ring. Player faces draw the icon as story cards.
+var CROSSHAIR = 'res://ArkhamHorrorLCG/images/crosshair_icon.png';
+var CROSSHAIR_FACES = {
+    act: {},
+    actBack: {},
+    agenda: {},
+    agendaBack: {},
+    agendaFrontPortrait: {},
+    agendaPortrait: {},
+    asset: { CardClass: 'Story', CardClass2: 'None', CardClass3: 'None' },
+    enemy: {},
+    enemyLocation: {},
+    event: { CardClass: 'Story' },
+    investigator: { CardClass: 'Story' },
+    investigatorBack: { Card: { CardClass: 'Story' } },
+    key: {},
+    location: {},
+    locationBack: {},
+    skill: { CardClass: 'Story' },
+    story: {},
+    tokenRules: {},
+    treachery: {},
+    treacheryLocation: {},
+};
+// story weaknesses whose encounter icon moves
+var CROSSHAIR_STORY_WEAKNESS = {
+    enemy: { Subtype: 'StoryWeakness' },
+    event: { CardClass: 'StoryWeakness' },
+    skill: { CardClass: 'StoryWeakness' },
+    treachery: { Subtype: 'StoryWeakness' },
+};
+function addCrosshairs(name, faces) {
+    for (var face in faces) {
+        var keys = faces[face];
+        var variant = {
+            Card: { Encounter: 'CustomEncounterSet', EncounterType: '-1' },
+            Portraits: { Encounter: CROSSHAIR },
+        };
+        for (var k in keys) {
+            if (k === 'Card') {
+                for (var ck in keys.Card) variant.Card[ck] = keys.Card[ck];
+            } else variant[k] = keys[k];
+        }
+        FACE_VARIANTS[face] = FACE_VARIANTS[face] || {};
+        FACE_VARIANTS[face][name] = variant;
+    }
+}
+addCrosshairs('crosshair', CROSSHAIR_FACES);
+addCrosshairs('crosshairStoryWeakness', CROSSHAIR_STORY_WEAKNESS);
+
 // Keys a handler reads without defining them in setDefaults; set on every
 // variant ("default" uses empty values). A legacy variant's Undefined sets
 // such keys for that variant alone.
@@ -2024,9 +2076,8 @@ function build(handler, faces, variant, extra, flexible) {
                             gc.getSettings().set(ck, extra.faceKeys.Card[ck]);
                     } else if (fk === 'Portraits') {
                         for (var pi = 0; pi < gc.getPortraitCount(); ++pi) {
-                            var pk = String(
-                                gc.getPortrait(pi).getBaseKey()
-                            ).replace('AHLCG-Face-', '');
+                            var pk = String(gc.getPortrait(pi).getBaseKey());
+                            pk = pk.substring(pk.lastIndexOf('-') + 1);
                             if (extra.faceKeys.Portraits[pk] != null)
                                 gc.getPortrait(pi).setSource(
                                     extra.faceKeys.Portraits[pk]
@@ -4465,16 +4516,17 @@ function writeCompose() {
             else base.getSettings().reset(key);
         });
         ['Collection', 'Encounter'].forEach(function (kind) {
-            var from = findPortrait(gc, 'AHLCG-Face-' + kind);
-            var to = findPortrait(base, 'AHLCG-Face-' + kind);
+            var from = findSetPortrait(gc, kind);
+            var to = findSetPortrait(base, kind);
             if (from != null && to != null) to.setSource(from.getSource());
         });
         return reopen(base);
     }
 
-    function findPortrait(gc, key) {
+    // the portrait of a kind of set, whatever face's key it has
+    function findSetPortrait(gc, kind) {
         for (var p = 0; p < gc.getPortraitCount(); ++p) {
-            if (String(gc.getPortrait(p).getBaseKey()) === key)
+            if (String(gc.getPortrait(p).getBaseKey()).endsWith('-' + kind))
                 return gc.getPortrait(p);
         }
         return null;
