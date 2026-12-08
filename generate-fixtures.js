@@ -1925,7 +1925,7 @@ var FACE_VARIANTS = {
 // The crosshair icon template as a custom encounter icon, placed
 // automatically, on each face that draws an encounter icon: its red corners
 // should meet the disc's ring. Player faces draw the icon as story cards.
-var CROSSHAIR = 'res://ArkhamHorrorLCG/images/crosshair_icon.png';
+var CROSSHAIR = 'res://ArkhamHorrorLCG/images/crosshair_icon';
 var CROSSHAIR_FACES = {
     act: {},
     actBack: {},
@@ -1955,12 +1955,13 @@ var CROSSHAIR_STORY_WEAKNESS = {
     skill: { CardClass: 'StoryWeakness' },
     treachery: { Subtype: 'StoryWeakness' },
 };
-function addCrosshairs(name, faces) {
+// the template as png or svg
+function addCrosshairs(name, faces, format) {
     for (var face in faces) {
         var keys = faces[face];
         var variant = {
             Card: { Encounter: 'CustomEncounterSet', EncounterType: '-1' },
-            Portraits: { Encounter: CROSSHAIR },
+            Portraits: { Encounter: CROSSHAIR + '.' + format },
         };
         for (var k in keys) {
             if (k === 'Card') {
@@ -1971,8 +1972,10 @@ function addCrosshairs(name, faces) {
         FACE_VARIANTS[face][name] = variant;
     }
 }
-addCrosshairs('crosshair', CROSSHAIR_FACES);
-addCrosshairs('crosshairStoryWeakness', CROSSHAIR_STORY_WEAKNESS);
+addCrosshairs('crosshair', CROSSHAIR_FACES, 'png');
+addCrosshairs('crosshairStoryWeakness', CROSSHAIR_STORY_WEAKNESS, 'png');
+addCrosshairs('crosshairSvg', CROSSHAIR_FACES, 'svg');
+addCrosshairs('crosshairStoryWeaknessSvg', CROSSHAIR_STORY_WEAKNESS, 'svg');
 
 // Keys a handler reads without defining them in setDefaults; set on every
 // variant ("default" uses empty values). A legacy variant's Undefined sets
