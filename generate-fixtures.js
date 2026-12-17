@@ -1785,6 +1785,19 @@ var FACE_VARIANTS = {
         noCopyright: {
             Card: { ShowCopyrightFront: '0', ShowCopyrightBack: '0' },
         },
+        longNumbers: {
+            Card: {
+                CollectionNumber: '178',
+                EncounterNumber: '26-27',
+                EncounterTotal: '45',
+            },
+        },
+        noCollectionNumber: {
+            Card: {
+                ShowCollectionNumberFront: '0',
+                ShowCollectionNumberBack: '0',
+            },
+        },
     },
     tokenRules: {
         replaced: {

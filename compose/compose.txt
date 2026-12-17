@@ -22,13 +22,19 @@ scenarioRules: 8 of 11 the same
   scenarioRules/filled other back reopened side 0: rows 531-537
   scenarioRules/resolution other back side 0: rows 531-537
   scenarioRules/resolution other back reopened side 0: rows 531-537
-story: 52 of 55 the same
-  story/noCollectorLine back side 0: rows 509-515
-  story/noCollectorLine back reopened side 0: rows 509-515
-  story/noCollectorLine front side 1: rows 508-515
-  story/noCollectorLine front reopened side 1: rows 508-515
+story: 57 of 63 the same
+  story/noCollectorLine back side 0: rows 504-516
+  story/noCollectorLine back reopened side 0: rows 504-516
+  story/noCollectorLine front side 1: rows 504-516
+  story/noCollectorLine front reopened side 1: rows 504-516
   story/noCollectorLine other back side 0: rows 531-537
   story/noCollectorLine other back reopened side 0: rows 531-537
+  story/noCollectionNumber back side 0: rows 504-516
+  story/noCollectionNumber back reopened side 0: rows 504-516
+  story/noCollectionNumber front side 1: rows 504-516
+  story/noCollectionNumber front reopened side 1: rows 504-516
+  story/noCollectionNumber other back side 0: rows 531-537
+  story/noCollectionNumber other back reopened side 0: rows 531-537
 tokenRules: 156 of 159 the same
   tokenRules/noCollectorLine back side 0: rows 531-537
   tokenRules/noCollectorLine back reopened side 0: rows 531-537
