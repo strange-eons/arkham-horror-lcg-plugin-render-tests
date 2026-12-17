@@ -257,6 +257,14 @@ var CARD = {
 
 var TWO_LINES = 'Spawn of\nthe Stars';
 var LONG_TOKEN = RULES + ' ' + RULES + ' ' + RULES;
+// full lines, the one before the clue circle ending just above its corner
+var ACT_LONG_RULES =
+    '<size 30%>Objective.</size>\n' +
+    new Array(7)
+        .fill(
+            'Each investigator at the Big Top must test <wil> (2) or take 1 <hor>.'
+        )
+        .join(' ');
 
 // The same values on both sides. Back keys take the suffix before a trailing
 // "Spacing", as the chaos token keys do.
@@ -1511,6 +1519,9 @@ var FACE_VARIANTS = {
                 TemplateReplacementBack: REPLACEMENT_IMAGE,
             },
         },
+        // text down into the clue circle's corner
+        longText: { Rules: ACT_LONG_RULES },
+        reversedLongText: { Orientation: 'Reversed', Rules: ACT_LONG_RULES },
     },
     investigatorBack: {
         parallel: { Card: { CardClass: 'ParallelSeeker' } },

@@ -97,7 +97,7 @@ investigatorBack: 20 of 27 the same, shared CardClass, Subtitle
   investigatorBack/crosshair other back reopened side 0: rows 531-537
   investigatorBack/crosshairSvg other back side 0: rows 531-537
   investigatorBack/crosshairSvg other back reopened side 0: rows 531-537
-act: 51 of 51 the same, shared ScenarioDeckID, ScenarioIndex
+act: 59 of 59 the same, shared ScenarioDeckID, ScenarioIndex
 actBack: 17 of 23 the same, shared ScenarioDeckID, ScenarioIndex
   actBack/default other back side 0: rows 531-537
   actBack/default other back reopened side 0: rows 531-537
